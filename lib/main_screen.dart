@@ -49,7 +49,7 @@ class _MainScreenState extends State<MainScreen> {
               _bottomNavIndex = index;
             });
           },
-          items: [
+          items: const [
             BottomNavigationBarItem(icon: Icon(Icons.home), label: '홈'),
             BottomNavigationBarItem(icon: Icon(Icons.category), label: '카테고리'),
             BottomNavigationBarItem(icon: Icon(Icons.group), label: '내모임'),
